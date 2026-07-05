@@ -1,0 +1,1 @@
+ALTER TABLE public.quiz_results ADD COLUMN questions_data JSONB;
